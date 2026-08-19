@@ -7,3 +7,5 @@ streamlit
 plotly
 matplotlib
 seaborn
+fastapi
+uvicorn
